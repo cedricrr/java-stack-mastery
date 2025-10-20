@@ -1,0 +1,593 @@
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+replay_pid*
+
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# BlueJ files
+*.ctxt
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Package Files
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Virtual machine crash logs
+hs_err_pid*
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+
+# Gradle
+.gradle/
+build/
+!gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.jar
+.gradletasknamecache
+
+# Gradle cache
+.gradle
+**/build/
+!src/**/build/
+
+# Ignore Gradle GUI config
+gradle-app.setting
+
+# Avoid ignoring Gradle wrapper jar file (.jar files are usually ignored)
+!gradle-wrapper.jar
+
+# Cache of project
+.gradletasknamecache
+
+# Eclipse m2e generated files
+.project
+.classpath
+.factorypath
+.settings/
+
+# Eclipse Core
+.project
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+.idea_modules/
+
+# IntelliJ specific
+*.iml
+*.ipr
+*.iws
+.idea/
+out/
+
+# NetBeans
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# VS Code
+.vscode/
+.code-workspace
+*.code-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+.*.sw?
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# Spring Boot
+spring-boot-devtools.properties
+application-local.yml
+application-local.properties
+application-dev.yml
+application-dev.properties
+application-test.yml
+application-test.properties
+
+# Spring Boot actuator
+/actuator/
+
+# Quarkus
+.quarkus/
+quarkus.log
+
+# Quarkus dev services
+.devservices/
+
+# Docker
+.docker/
+*.log
+.dockerignore
+
+# Docker Compose
+docker-compose.override.yml
+.env.local
+
+# Kubernetes
+*.kubeconfig
+secrets/
+*.secret
+*secret.yaml
+*secret.yml
+
+# Kubernetes local config
+.kube/config
+kubeconfig
+*.kubeconfig
+
+# Helm
+charts/**/charts/
+*.tgz
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform.lock.hcl
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Diagnostic reports
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+.nyc_output/
+
+# Test coverage
+target/site/jacoco/
+coverage/
+*.lcov
+
+# JaCoCo
+jacoco.exec
+jacoco-it.exec
+
+# SonarQube
+.sonar/
+.scannerwork/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+
+# H2 Database
+*.h2.db
+*.trace.db
+
+# Flyway
+flyway.conf
+
+# Liquibase
+liquibase.properties
+
+# Redis
+dump.rdb
+
+# Secrets and credentials
+*.pem
+*.key
+*.cert
+*.crt
+*.p12
+*.jks
+*.keystore
+*.truststore
+credentials.json
+service-account.json
+gcp-key.json
+aws-credentials
+azure-credentials
+
+# API Keys
+.api-keys
+api-keys.txt
+secrets.txt
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+.*.sw?
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Archives
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
+# Node (se houver frontend)
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# Python (se houver scripts)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Package files
+*.deb
+*.rpm
+
+# Backup files
+*.bak
+*.gho
+*.ori
+*.orig
+*.tmp
+
+# Local workspace
+.workspace/
+workspace/
+
+# JRebel
+rebel.xml
+
+# Eclipse
+.metadata
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.loadpath
+.recommenders
+.externalToolBuilders/
+*.launch
+.buildpath
+.target
+.tern-project
+.texlipse
+.springBeans
+.recommenders/
+.apt_generated/
+.apt_generated_test/
+.cache-main
+.scala_dependencies
+.worksheet
+
+# PyCharm
+.idea/
+*.iml
+
+# JetBrains IDEs
+.idea/
+*.iml
+out/
+.idea_modules/
+atlassian-ide-plugin.xml
+com_crashlytics_export_strings.xml
+crashlytics.properties
+crashlytics-build.properties
+fabric.properties
+
+# CMake
+cmake-build-*/
+
+# Mongo Explorer plugin
+.idea/**/mongoSettings.xml
+
+# File-based project format
+*.iws
+
+# mpeltonen/sbt-idea plugin
+.idea_modules/
+
+# JIRA plugin
+atlassian-ide-plugin.xml
+
+# Cursive Clojure plugin
+.idea/replstate.xml
+
+# SonarLint plugin
+.idea/**/sonarIssues.xml
+
+# Crashlytics plugin
+com_crashlytics_export_strings.xml
+crashlytics.properties
+crashlytics-build.properties
+fabric.properties
+
+# Editor-based Rest Client
+.idea/httpRequests
+
+# Android studio 3.1+ serialized cache file
+.idea/caches/build_file_checksums.ser
+
+# JEnv
+.java-version
+
+# SDKMAN
+.sdkman/
+
+# Misc
+*.orig
+*.rej
+.~lock.*
+
+# Build artifacts
+dist/
+lib/
+bin/
+
+# Documentation builds
+docs/_build/
+site/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# Certificates
+*.pem
+*.crt
+*.cer
+*.der
+*.p7b
+*.p7c
+*.p12
+*.pfx
+
+# Cloud specific
+.gcloud/
+.aws/
+.azure/
+
+# Local scripts
+local-*.sh
+local-*.ps1
+test-*.sh
+test-*.ps1
+
+# Performance test results
+jmeter.log
+perfmon.log
+
+# Application specific
+uploads/
+downloads/
+temp/
+tmp/
+
+# Backup directories
+backup/
+backups/
+
+# Generated documentation
+javadoc/
+apidoc/
+api-docs/
+
+# Lock files
+*.lock
+package-lock.json
+yarn.lock
+Gemfile.lock
+Pipfile.lock
+
+# Cache
+.cache/
+*.cache
+
+# Generated files
+generated/
+.generated/
+
+# WireMock
+mappings/
+__files/
+
+# GraphQL
+schema.graphql
+schema.json
+
+# Protobuf
+*.pb
+*.pb.go
+
+# gRPC
+*.proto
+
+# Avro
+*.avsc
+*.avro
+
+# Thrift
+*.thrift
+
+# OpenAPI/Swagger
+swagger.json
+swagger.yaml
+openapi.json
+openapi.yaml
+
+# Changelog (se gerado automaticamente)
+CHANGELOG.md
+
+# TODO files (se você não quiser versionar)
+TODO.md
+TODO.txt
+
+# Notes
+NOTES.md
+notes.txt
+
+# Local configuration
+config.local.json
+config.local.yml
+config.local.properties
+
+# IDE specific project files
+*.sublime-project
+*.sublime-workspace
+
+# Benchmarking
+benchmarks/
+*.bench
+
+# Profiling
+*.prof
+*.hprof
+
+# JMH
+jmh-result.json
+
+# Keep empty directories
+!.gitkeep
+!**/.gitkeep
